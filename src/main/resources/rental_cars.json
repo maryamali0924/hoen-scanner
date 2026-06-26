@@ -1,0 +1,32 @@
+[
+  {
+    "city": "shaleport",
+    "title": "Al's Amphibious Automobiles",
+    "kind": "car"
+  },
+  {
+    "city": "petalborough",
+    "title": "Speedy's",
+    "kind": "car"
+  },
+  {
+    "city": "petalborough",
+    "title": "Slow Rollers",
+    "kind": "car"
+  },
+  {
+    "city": "petalborough",
+    "title": "Nothin' But Bikes",
+    "kind": "car"
+  },
+  {
+    "city": "rustburg",
+    "title": "clank's clunks",
+    "kind": "car"
+  },
+  {
+    "city": "rustburg",
+    "title": "Lulul's Lemons",
+    "kind": "car"
+  }
+]
